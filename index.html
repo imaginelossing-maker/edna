@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EDDI RAE PRODUCTIONS | THE DIGITAL LENS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#adc7ff",
+                        "on-tertiary-container": "#282a2a",
+                        "secondary-container": "#484949",
+                        "on-primary-fixed": "#001a41",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#004493",
+                        "tertiary-container": "#909191",
+                        "primary-container": "#4a8eff",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#313030",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#353534",
+                        "surface-tint": "#adc7ff",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-primary-container": "#00285b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-container": "#b8b8b8",
+                        "inverse-primary": "#005bc0",
+                        "on-surface": "#e5e2e1",
+                        "secondary-fixed": "#e3e2e2",
+                        "tertiary": "#c6c6c7",
+                        "surface-variant": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#c6c6c6",
+                        "on-primary": "#002e68",
+                        "outline": "#8b90a0",
+                        "primary": "#adc7ff",
+                        "outline-variant": "#414754",
+                        "surface-container": "#201f1f",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#2f3131",
+                        "on-surface-variant": "#c1c6d7",
+                        "background": "#131313"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "max-width": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+
+    .glow-logo {
+    filter: drop-shadow(0 0 15px rgba(255, 178, 188, 0.6));
+    animation: logo-float 6s ease-in-out infinite;
+}
+
+@keyframes logo-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        filter: drop-shadow(0 0 15px rgba(255, 178, 188, 0.4));
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.02);
+        filter: drop-shadow(0 0 30px rgba(255, 178, 188, 0.8));
+    }
+}
+        @keyframes glow-pulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.05); }
+        }
+        .glow-primary {
+            box-shadow: 0 0 20px rgba(173, 199, 255, 0.4);
+        }
+        .viewfinder-bracket {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-color: #c0c0c0;
+            opacity: 0.4;
+        }
+        .glass-card {
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 192, 192, 0.2);
+        }
+        .scroll-indicator::after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 40px;
+            background: linear-gradient(to bottom, #adc7ff, transparent);
+            left: 50%;
+            top: 100%;
+            animation: scroll-line 2s infinite ease-in-out;
+        }
+        @keyframes scroll-line {
+            0% { height: 0; top: 0; opacity: 0; }
+            50% { height: 40px; top: 0; opacity: 1; }
+            100% { height: 0; top: 40px; opacity: 0; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-xl dark:bg-surface/80 fixed top-0 w-full z-50 border-b border-secondary/20 shadow-[0_0_20px_rgba(173,199,255,0.1)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-max-width mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-primary/10 transition-all duration-300 p-2 rounded-full scale-95 active:scale-90" onclick="toggleDrawer()">menu</button>
+<h1 class="font-headline-lg text-[24px] md:text-headline-lg font-bold text-on-surface dark:text-on-surface tracking-tighter uppercase">EDDI RAE</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="index.html">HOME</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">ABOUT</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="work.html">WORK</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="vision.html">VISION</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="contact.html">CONTACT</a>
+</nav>
+<span class="font-label-caps text-label-caps text-tertiary opacity-60">EST. 2026</span>
+</div>
+</header>
+<!-- NavigationDrawer (Hidden by default) -->
+<div class="h-full w-80 fixed left-0 top-0 z-[60] bg-surface-container-lowest/95 backdrop-blur-2xl border-r border-secondary/20 shadow-2xl -translate-x-full transition-transform duration-500 ease-in-out" id="drawer">
+<div class="flex flex-col p-gutter space-y-8">
+<div class="flex justify-between items-center mb-8">
+<span class="font-headline-md text-headline-md text-primary tracking-widest">THE DIGITAL LENS</span>
+<button class="material-symbols-outlined text-on-surface" onclick="toggleDrawer()">close</button>
+</div>
+<nav class="space-y-6">
+<a class="flex items-center gap-4 group" href="index.html">
+<span class="material-symbols-outlined text-primary" data-weight="fill">home</span>
+<span class="font-label-caps text-label-caps text-primary font-bold tracking-[0.2em] hover:translate-x-2 transition-transform duration-500">HOME</span>
+</a>
+<a class="flex items-center gap-4 group" href="about.html">
+<span class="material-symbols-outlined text-tertiary-container">info</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">ABOUT</span>
+</a>
+<a class="flex items-center gap-4 group" href="work.html">
+<span class="material-symbols-outlined text-tertiary-container">movie</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">WORK</span>
+</a>
+<a class="flex items-center gap-4 group" href="vision.html">
+<span class="material-symbols-outlined text-tertiary-container">visibility</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">VISION</span>
+</a>
+<a class="flex items-center gap-4 group" href="contact.html">
+<span class="material-symbols-outlined text-tertiary-container">mail</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">CONTACT</span>
+</a>
+</nav>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/60 z-[55] hidden transition-opacity duration-500" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden px-margin-mobile md:px-margin-desktop">
+<!-- Cinematic Background Mock -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-background z-10"></div>
+<img class="w-full h-full object-cover grayscale opacity-40 scale-105 animate-[pulse_10s_infinite_alternate]" data-alt="A cinematic wide shot of a high-tech film production set with professional cameras, glowing monitors, and electric blue ambient lighting. The atmosphere is mysterious and creative, with smoke machines adding a hazy depth to the silver architectural equipment. The style is ultra-modern and minimalist, emphasizing the 'future of visual storytelling' with high contrast and deep shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNvWDsvbWcUPLuqMyZGvVFG7JhaV06HQuASM-7EBVYtZP1lSqeyRM0KcHDJaBlDriYiw6zhcVvXNmMEVu4FU63tIbUCWUu1rkWmuHyyp0CtL4LwF3bKh2ebrA8KQ3DP-gL--suXw_VIldoETrN3WFbQCBoIAUyJIg8QxHGRw8_0R8o_om6FbuVpj9KFA2sMyVjzsDQ8l4JPngGUijqcovWIcYu1RNJMi_lakY4lMwUrVAYrJwK9XrYURu50aCJlVu3xmGCxQHX8g"/>
+</div>
+<!-- Content -->
+<div class="relative z-20 text-center max-w-4xl mx-auto flex flex-col items-center">
+<div class="mb-12 relative group">
+<div class="absolute inset-0 blur-3xl bg-primary/20 scale-150 animate-pulse"></div>
+
+<div class="mb-12 relative group flex justify-center items-center">
+    <div class="absolute inset-0 blur-3xl bg-primary/20 scale-150 animate-pulse"></div>
+<img 
+  alt="Eddi Rae Logo" 
+  class="w-72 md:w-96 relative z-10 glow-logo" 
+  src="https://lh3.googleusercontent.com/aida/ADBb0ujONAyCK4WeDHJ_xsDm9uBSUYTR7uNfxKnVQf8ViFbeDjUPwzXkap9cOzgqoBwHM1Frtbe2Ze1ZkcL2lxxplboRnhFfYWuchOj2c_mOu8zzl5IjQaikel9UpaDJvZn_mRtfhCHPqULgTKgBP5kcL7j-Tk4XUR_s_6DAMOKtM3rAtKZT4T8_CGPII47PnvXC5hogeiyR0mCrzX1MmMpapBS78gqM1Io8bZR_NKz_wX1CNcOugD7LYpC2nQ"/>
+
+    <!-- Viewfinder Brackets -->
+    <div class="viewfinder-bracket top-0 left-0 border-t-2 border-l-2"></div>
+    <div class="viewfinder-bracket top-0 right-0 border-t-2 border-r-2"></div>
+    <div class="viewfinder-bracket bottom-0 left-0 border-b-2 border-l-2"></div>
+    <div class="bottom-0 right-0 viewfinder-bracket border-b-2 border-r-2"></div>
+</div>
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase mb-8 leading-tight tracking-tighter">
+                    Creating the Future <br/> of <span class="text-primary italic">Visual Storytelling</span>
+</h2>
+<div class="flex flex-col md:flex-row gap-6 mt-8">
+<button class="px-8 py-4 border border-primary text-on-surface font-headline-md text-body-lg uppercase tracking-widest hover:bg-primary hover:text-background hover:glow-primary transition-all duration-300">
+                        Explore Works
+                    </button>
+<button class="px-8 py-4 text-tertiary-fixed-dim font-headline-md text-body-lg uppercase tracking-widest hover:text-white group transition-all duration-300">
+                        Our Vision
+                        <span class="block h-[1px] w-0 bg-primary group-hover:w-full transition-all duration-300"></span>
+</button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 scroll-indicator flex flex-col items-center gap-2">
+<span class="font-label-caps text-[10px] tracking-[0.3em] opacity-40">SCROLL</span>
+</div>
+</section>
+<!-- Featured Bento Grid -->
+<section class="py-32 px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<span class="font-label-caps text-label-caps text-primary tracking-[0.4em] mb-4 block">PORTFOLIO</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase">Selected Works</h3>
+</div>
+<p class="max-w-md text-on-surface-variant font-body-md">
+                    Bridging the gap between cinematic tradition and digital innovation through rigorous visual research and creative exploration.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Featured Card -->
+<div class="md:col-span-8 group relative overflow-hidden h-[500px] border border-secondary/10">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" data-alt="A cinematic low-angle shot of a lone traveler walking through a futuristic neon city street at night. The lighting is dominated by electric blue and deep silver tones, creating a moody, glassmorphic atmosphere. Reflections of light shimmer on wet surfaces, while the overall mood is professional and storytelling-focused, emphasizing high-end commercial production value." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8QlQH7RTy5AoFMuzD9d9zf95jGoyRHGAeqMq5tIyW-owxGEdsoY_ryQ9elKpOH5SyLZ6dfvBU9Eps_9hoqdapKAVTJnBciuWPPneq0e-c4jxuGiWLiK4bqjLBP5GR6uLdb2BqeN19El42hHP5LGG5QOvZjAug0VK1xvhVD25J2QSrZvk_REWN7IdjAuSSLHAln8mKZZNQCRYJ5ThrHwLa8hyzvIaSJBEqeBsCY_rjSanxol6naByk4XvhAn5EWIQN3ppbFEVL2w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8">
+<div class="flex gap-2 mb-4">
+<span class="px-3 py-1 border border-silver/30 font-label-caps text-[10px] uppercase">Commercial</span>
+<span class="px-3 py-1 border border-silver/30 font-label-caps text-[10px] uppercase">2024</span>
+</div>
+<h4 class="font-headline-md text-headline-md uppercase">The Neon Horizon</h4>
+</div>
+<!-- Hover Glow Effect -->
+<div class="absolute inset-0 opacity-0 group-hover:opacity-20 bg-primary/20 transition-opacity duration-500 pointer-events-none"></div>
+</div>
+<!-- Secondary Cards -->
+<div class="md:col-span-4 space-y-gutter">
+<div class="group relative overflow-hidden h-[238px] border border-secondary/10">
+<img class="w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105" data-alt="A macro shot of a vintage cinema lens with light reflecting off the glass elements. The image is crisp and professional, using a cool color palette of silvers and electric blues. The shallow depth of field draws focus to the intricate internal mechanics of the lens, representing technical precision and the 'digital lens' aesthetic of Eddi Rae Productions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6LerOK2efeB3C-FR0REbULg7MQy05SbNBwElYp9mKBIp7MeDLbQrA2uYK5C2vAQUVrqepSxYwgt903f6LjySOlfxGSYA6jD16KZX9rEOFXJQxHxBD8WXId_tNZQVBMV6rTdmPhYCJkoZzyG5tH5od9AdfesO4yfNVvB2uz-_hhcRaKN5aIxJ44-c47vxt2fsx7TKLGOPDu864ZsKc4zTAu7Jrmjt3JJmpGwW-S8lq8ZMSY32glvJO7SrnEmZGRyB4yvDOdak4Mg"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="absolute top-4 right-4">
+<span class="material-symbols-outlined text-white opacity-40">play_circle</span>
+</div>
+</div>
+<div class="group glass-card p-8 h-[238px] flex flex-col justify-between hover:border-primary/50 transition-colors">
+<span class="font-label-caps text-label-caps text-primary tracking-widest">LATEST VISION</span>
+<h4 class="font-headline-md text-[24px] uppercase leading-tight">Abstract Geometry in Narrative Film</h4>
+<a class="font-label-caps text-[10px] text-on-surface-variant group-hover:text-primary transition-colors flex items-center gap-2" href="#">
+                            READ ARTICLE <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Asymmetric Row -->
+<div class="md:col-span-4 h-[400px] group relative overflow-hidden border border-secondary/10">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="A minimalist architectural shot of a sleek, dark building with sharp silver edges and glowing blue linear lights running along its facade. The composition is highly geometric and high-contrast, representing the fusion of tech and art. The mood is ethereal and futuristic, aligning with a high-end cinematic production house's visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKqO8VP_smc0VkKD5HJDRC6ym8i1uIf5KVYKRDN5LV8MfkRevnZuJGquPodxlZkZT2LW1LlxsFBY9OrDRgdI7pJ2EPVbuDDh_boO-OL-gONSCfz2rkbyNH2CzE_5uMv9vYSq0UMFdguWyHSxgzVcZOUcKW16uPoZJIYcVtMIG-rA2EN8v8aGhU_sFMOZqzTQsHSUsJY8yPw5Q9Mc89T04FPTUhzu7jK7qpU8kmpYRLZOLHKl3B_kdC6RY-vUraQKQvFFXNbEQVAg"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<h4 class="font-headline-md text-[20px] uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity duration-500">Spatial Depth</h4>
+</div>
+</div>
+<div class="md:col-span-8 h-[400px] glass-card flex items-center justify-center px-12 text-center relative overflow-hidden group">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-[100px] animate-pulse"></div>
+<div>
+<span class="material-symbols-outlined text-primary text-5xl mb-6" data-weight="fill">camera_video</span>
+<h4 class="font-headline-lg text-headline-lg-mobile md:text-[36px] uppercase mb-4">Redefining the Frame</h4>
+<p class="font-body-md text-on-surface-variant max-w-lg mx-auto">
+                            Every project is a research endeavor. We utilize custom light-rigging and proprietary post-processing to create images that haven't been seen before.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Contact Teaser -->
+<section class="py-32 border-t border-secondary/10 overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-8">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase leading-none">
+                        Let's start <br/> a <span class="text-primary italic">Dialogue</span>
+</h3>
+<p class="font-body-lg text-on-surface-variant">
+                        Whether you're a filmmaker with a vision or a brand looking to evolve, our digital lens is ready to focus on your story.
+                    </p>
+</div>
+<div class="flex-1 w-full max-w-md">
+<form class="space-y-12">
+<div class="relative group">
+<input class="w-full bg-transparent border-b border-secondary/30 py-4 font-label-caps text-label-caps focus:outline-none focus:border-primary transition-all duration-500 placeholder:text-secondary/50" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<div class="absolute bottom-0 left-0 h-[2px] bg-primary w-0 group-focus-within:w-full transition-all duration-700"></div>
+</div>
+<button class="font-label-caps text-label-caps tracking-[0.3em] flex items-center gap-4 hover:text-primary transition-colors group">
+                            JOIN THE NETWORK <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">trending_flat</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface w-full py-12 border-t border-secondary/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter w-full max-w-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-headline-md text-headline-md text-on-surface uppercase tracking-widest text-[20px]">EDDI RAE</span>
+<p class="font-label-caps text-[10px] text-tertiary tracking-widest">© 2024 EDDI RAE PRODUCTIONS. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">VIMEO</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">LINKEDIN</a>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full border border-secondary/20 flex items-center justify-center hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const isOpen = drawer.classList.contains('translate-x-0');
+
+            if (isOpen) {
+                drawer.classList.remove('translate-x-0');
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            } else {
+                drawer.classList.remove('-translate-x-full');
+                drawer.classList.add('translate-x-0');
+                overlay.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Atmosphere Effect: Mouse subtle light track
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.animate-pulse');
+            if (glow) {
+                const x = (e.clientX / window.innerWidth) * 20;
+                const y = (e.clientY / window.innerHeight) * 20;
+                glow.style.transform = `translate(${x}px, ${y}px)`;
+            }
+        });
+    </script>
+</body></html>

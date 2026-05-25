@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EDDI RAE | Vision &amp; Mission</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#adc7ff",
+                        "on-tertiary-container": "#282a2a",
+                        "secondary-container": "#484949",
+                        "on-primary-fixed": "#001a41",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#004493",
+                        "tertiary-container": "#909191",
+                        "primary-container": "#4a8eff",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#313030",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#353534",
+                        "surface-tint": "#adc7ff",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-primary-container": "#00285b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-container": "#b8b8b8",
+                        "inverse-primary": "#005bc0",
+                        "on-surface": "#e5e2e1",
+                        "secondary-fixed": "#e3e2e2",
+                        "tertiary": "#c6c6c7",
+                        "surface-variant": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#c6c6c6",
+                        "on-primary": "#002e68",
+                        "outline": "#8b90a0",
+                        "primary": "#adc7ff",
+                        "outline-variant": "#414754",
+                        "surface-container": "#201f1f",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#2f3131",
+                        "on-surface-variant": "#c1c6d7",
+                        "background": "#131313"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "max-width": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #0a0a0a;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 192, 192, 0.2);
+        }
+        .electric-glow {
+            box-shadow: 0 0 20px rgba(173, 199, 255, 0.1);
+        }
+        .hover-glow:hover {
+            box-shadow: 0 0 30px rgba(173, 199, 255, 0.3);
+            border-color: rgba(173, 199, 255, 0.5);
+        }
+        .viewfinder-bracket::before, .viewfinder-bracket::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-color: #c0c0c0;
+            border-style: solid;
+            opacity: 0.4;
+        }
+        .bracket-tl::before { top: 12px; left: 12px; border-width: 1px 0 0 1px; }
+        .bracket-tr::before { top: 12px; right: 12px; border-width: 1px 1px 0 0; }
+        .bracket-bl::before { bottom: 12px; left: 12px; border-width: 0 0 1px 1px; }
+        .bracket-br::before { bottom: 12px; right: 12px; border-width: 0 1px 1px 0; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-surface/80 border-b border-secondary/20 shadow-[0_0_20px_rgba(173,199,255,0.1)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-max-width mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-primary/10 transition-all duration-300 p-2 rounded-full scale-95 active:scale-90" onclick="toggleDrawer()">menu</button>
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface dark:text-on-surface tracking-tighter">EDDI RAE</h1>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">HOME</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">ABOUT</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="work.html">WORK</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="vision.html">VISION</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="contact.html">CONTACT</a>
+</nav>
+<div class="font-headline-md text-headline-md uppercase tracking-widest text-primary hidden md:block">
+                EST. 2026
+            </div>
+</div>
+</header>
+<!-- NavigationDrawer (Hidden by default) -->
+<div class="h-full w-80 fixed left-0 top-0 z-[60] bg-surface-container-lowest/95 backdrop-blur-2xl border-r border-secondary/20 shadow-2xl -translate-x-full transition-transform duration-500 ease-in-out" id="drawer">
+<div class="flex flex-col p-gutter space-y-8">
+<div class="flex justify-between items-center mb-8">
+<span class="font-headline-md text-headline-md text-primary tracking-widest">THE DIGITAL LENS</span>
+<button class="material-symbols-outlined text-on-surface" onclick="toggleDrawer()">close</button>
+</div>
+<nav class="space-y-6">
+<a class="flex items-center gap-4 group" href="index.html">
+<span class="material-symbols-outlined text-primary" data-weight="fill">home</span>
+<span class="font-label-caps text-label-caps text-primary font-bold tracking-[0.2em] hover:translate-x-2 transition-transform duration-500">HOME</span>
+</a>
+<a class="flex items-center gap-4 group" href="about.html">
+<span class="material-symbols-outlined text-tertiary-container">info</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">ABOUT</span>
+</a>
+<a class="flex items-center gap-4 group" href="work.html">
+<span class="material-symbols-outlined text-tertiary-container">movie</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">WORK</span>
+</a>
+<a class="flex items-center gap-4 group" href="vision.html">
+<span class="material-symbols-outlined text-tertiary-container">visibility</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">VISION</span>
+</a>
+<a class="flex items-center gap-4 group" href="contact.html">
+<span class="material-symbols-outlined text-tertiary-container">mail</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">CONTACT</span>
+</a>
+</nav>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/60 z-[55] hidden transition-opacity duration-500" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto mb-32 relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-primary/5 rounded-full blur-[100px] animate-pulse"></div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-8">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.3em] mb-4 block">MANIFESTO</span>
+<h2 class="font-display-lg text-[48px] md:text-display-lg text-white leading-tight">THE DIGITAL LENS: <br/><span class="text-primary">FUTURE OF STORYTELLING</span></h2>
+</div>
+<div class="md:col-span-4 pb-4">
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm">
+                        Defining the intersection of cinematic artistry and technological innovation. We don't just capture moments; we architect experiences.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Vision & Mission Split Layout -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 mb-32">
+<!-- VISION SECTION -->
+<div class="group relative viewfinder-bracket bracket-tl bracket-br glass-panel p-12 overflow-hidden transition-all duration-500 hover:scale-[1.01]">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-primary">visibility</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline-lg text-headline-lg text-white mb-8 border-b border-primary/30 pb-4 inline-block">OUR VISION</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-12 leading-relaxed">
+                        To be the global benchmark for digital narrative excellence, where every frame serves as a bridge between the physical and the sublime. We envision a world where cinematic technology amplifies human emotion rather than replacing it.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">01 PERSPECTIVE</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Uncompromising commitment to unique vantage points.</p>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">02 IMPACT</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Creating cultural ripples through high-fidelity media.</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-transparent"></div>
+</div>
+<!-- MISSION SECTION -->
+<div class="group relative viewfinder-bracket bracket-tr bracket-bl glass-panel p-12 overflow-hidden transition-all duration-500 hover:scale-[1.01]">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-primary">movie</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline-lg text-headline-lg text-white mb-8 border-b border-primary/30 pb-4 inline-block">OUR MISSION</h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-12 leading-relaxed">
+                        To empower visionaries by providing a masterfully crafted visual language. We utilize cutting-edge AI-integrated workflows and architectural composition to transform abstract concepts into indelible cinematic reality.
+                    </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">01 INNOVATION</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Pioneering digital techniques in every production.</p>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">02 PRECISION</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Framing every narrative with architectural exactness.</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent to-primary"></div>
+</div>
+</section>
+<!-- Abstract Bento Grid (AI Visuals) -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto mb-32">
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-[800px] md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic wide shot of a high-tech film studio in 2024, featuring glowing electric blue neon lines integrated into the dark walls. Professional cinema cameras are mounted on futuristic robotic arms, surrounded by semi-transparent glass panels reflecting data streams. The atmosphere is cold, professional, and advanced, with a heavy emphasis on deep blacks and silver architectural accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX4_QNk4i5ljrBv4OyPzKWOs9nmadJkbZltrSEjvAXzTZr6eZOJDg8qCUclzpzOPKfFfcyZdQ3PQVFn9gnlAEI8uu5zuvhk8uDlROc82cLMpegOd01hUxZ5o5Y4QQo-j4NjRBgo56cuW-6XiLLyml6QkEBlYW7pWiVXnIz0xwpdMrmQ8J9fot3PEMzfr6rfLZCpw_UsliyJrldYmeC5ihC_b4c-vIZc0OZcggS9nP1M9bKQ2Cc8ObFbtzRGsK8rt1rdWqiQapNgg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8">
+<span class="font-label-caps text-label-caps text-white px-3 py-1 border border-white/20 glass-panel">CINEMATIC CORE</span>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A macro detail shot of a professional camera lens reflecting a digital grid of electric blue data. The lighting is high-contrast with deep shadows and sharp silver highlights on the lens housing. The image embodies the digital lens concept, where technology and optics merge in a sophisticated, minimalist aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARo9HGZUSGTHqP1_diPSfuWrhVVF98asP7UFGYUnmxvSs2Mj3QsTiRYP2mcbLQWgZ6mqKAa1i-Fe2rQb8hVXxhx7oS2RTfcsG0jGQSYU-QW9DBpnZUwE_8H8Fv4A_TGJHNyb0JGl9kSoBMSxK91zsmWiqa07nf8m-ARaJaVutKDAe8OHaZzB7vvMmJld3frz9nS4lFIz1fatDrATIe6k5Lb57mzAFn4dpQyrt8nG-UZzM_RddbrupAD-r1PmycueNm1dIG7usMZw"/>
+</div>
+<div class="md:col-span-1 md:row-span-1 glass-panel flex flex-col justify-center p-8 border-primary/20">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">analytics</span>
+<h4 class="font-headline-md text-[24px] text-white mb-2">PRECISION ANALYTICS</h4>
+<p class="font-body-md text-on-surface-variant">Data-driven storytelling that resonates with modern audiences.</p>
+</div>
+<div class="md:col-span-2 md:row-span-1 relative overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An abstract visualization of digital networking and AI connectivity, featuring intricate silver wireframe structures floating in a dark void. Electric blue light pulses through the connections, creating a sense of energy and data movement. The style is ultra-minimalist and futuristic, aligning with a premium production house brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATMc_2kjLVoZzytKeZkYa9yLZco3l5jvTiO7BrYJD8fJdjYSslR05Ue8UtkVxdg-z3hOiZnK5eBFHBHS7DIvwuYLndMrdJ0K_P9eyeRSZrWgVGjrfSfVurzMj7v2au98dd0rWsgfUhdgYq6684a3NsoSwVn63CvFKvMDx41c2zrfqmrWpAKytbMpwLDVLWveBFAtah8QnpnsMi23m977I-Ly_FpNQ30lwZfK_KJxnTE9Rz4NpAdbAzGj8g2C-XP285sTW9qb0fng"/>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto text-center py-24 glass-panel relative overflow-hidden border-x-0 border-y-1">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/5 via-transparent to-transparent"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-white mb-8">READY TO DEFINE THE FUTURE?</h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<button class="px-12 py-4 border border-primary text-white font-headline-md text-body-lg uppercase tracking-widest hover:bg-primary hover:text-surface transition-all duration-300 shadow-[0_0_15px_rgba(173,199,255,0.2)]">
+                        START PRODUCTION
+                    </button>
+<button class="px-12 py-4 text-tertiary hover:text-white transition-colors flex items-center gap-2 group">
+<span class="font-label-caps text-label-caps">VIEW CASE STUDIES</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-secondary/10 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter w-full max-w-max-width mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">EDDI RAE</h2>
+<p class="font-label-caps text-label-caps text-tertiary">© 2024 EDDI RAE PRODUCTIONS. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">VIMEO</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">LINKEDIN</a>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction Scripts -->
+<script>
+        document.addEventListener('mousemove', (e) => {
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            document.querySelectorAll('.animate-float').forEach(el => {
+                const speed = 20;
+                const x = (window.innerWidth / 2 - e.pageX) / speed;
+                const y = (window.innerHeight / 2 - e.pageY) / speed;
+                el.style.transform = `translateX(${x}px) translateY(${y}px)`;
+            });
+        });
+
+        // Simple smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const isClosed = drawer.classList.contains('-translate-x-full');
+
+            if (isClosed) {
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+                setTimeout(() => overlay.classList.add('opacity-100'), 10);
+            } else {
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.remove('opacity-100');
+                setTimeout(() => overlay.classList.add('hidden'), 300);
+            }
+        }
+    </script>
+</body></html>

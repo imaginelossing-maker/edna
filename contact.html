@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | EDDI RAE PRODUCTIONS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#adc7ff",
+                        "on-tertiary-container": "#282a2a",
+                        "secondary-container": "#484949",
+                        "on-primary-fixed": "#001a41",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#004493",
+                        "tertiary-container": "#909191",
+                        "primary-container": "#4a8eff",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#313030",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-highest": "#353534",
+                        "surface-tint": "#adc7ff",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-primary-container": "#00285b",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-container": "#b8b8b8",
+                        "inverse-primary": "#005bc0",
+                        "on-surface": "#e5e2e1",
+                        "secondary-fixed": "#e3e2e2",
+                        "tertiary": "#c6c6c7",
+                        "surface-variant": "#353534",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#c6c6c6",
+                        "on-primary": "#002e68",
+                        "outline": "#8b90a0",
+                        "primary": "#adc7ff",
+                        "outline-variant": "#414754",
+                        "surface-container": "#201f1f",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-tertiary": "#2f3131",
+                        "on-surface-variant": "#c1c6d7",
+                        "background": "#131313"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "max-width": "1440px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "label-caps": ["Space Grotesk"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "display-lg": ["80px", {"lineHeight": "90px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-primary {
+            box-shadow: 0 0 15px rgba(173, 199, 255, 0.4);
+        }
+        .bracket-tl { border-top: 2px solid #adc7ff; border-left: 2px solid #adc7ff; width: 24px; height: 24px; position: absolute; top: -4px; left: -4px; }
+        .bracket-tr { border-top: 2px solid #adc7ff; border-right: 2px solid #adc7ff; width: 24px; height: 24px; position: absolute; top: -4px; right: -4px; }
+        .bracket-bl { border-bottom: 2px solid #adc7ff; border-left: 2px solid #adc7ff; width: 24px; height: 24px; position: absolute; bottom: -4px; left: -4px; }
+        .bracket-br { border-bottom: 2px solid #adc7ff; border-right: 2px solid #adc7ff; width: 24px; height: 24px; position: absolute; bottom: -4px; right: -4px; }
+        
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(192, 192, 192, 0.1);
+        }
+        
+        input:focus + label, input:not(:placeholder-shown) + label {
+            transform: translateY(-24px) scale(0.85);
+            color: #adc7ff;
+        }
+        
+        .electric-glow:hover {
+            box-shadow: 0 0 20px rgba(173, 199, 255, 0.5);
+            background-color: #adc7ff !important;
+            color: #001a41 !important;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-xl dark:bg-surface/80 fixed top-0 w-full z-50 border-b border-secondary/20 shadow-[0_0_20px_rgba(173,199,255,0.1)]">
+<div class="flex justify-between items-center px-margin-desktop py-6 w-full max-width mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-primary/10 transition-all duration-300 p-2 rounded-full scale-95 active:scale-90" onclick="toggleDrawer()">menu</button>
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface dark:text-on-surface tracking-tighter">EDDI RAE</h1>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="index.html">HOME</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="about.html">ABOUT</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="work.html">WORK</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors" href="vision.html">VISION</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="contact.html">CONTACT</a>
+</nav>
+<div class="font-headline-md text-headline-md uppercase tracking-widest text-primary dark:text-primary-fixed-dim">
+                EST. 2026
+            </div>
+</div>
+</header>
+<!-- NavigationDrawer (Hidden by default) -->
+<div class="h-full w-80 fixed left-0 top-0 z-[60] bg-surface-container-lowest/95 backdrop-blur-2xl border-r border-secondary/20 shadow-2xl -translate-x-full transition-transform duration-500 ease-in-out" id="drawer">
+<div class="flex flex-col p-gutter space-y-8">
+<div class="flex justify-between items-center mb-8">
+<span class="font-headline-md text-headline-md text-primary tracking-widest">THE DIGITAL LENS</span>
+<button class="material-symbols-outlined text-on-surface" onclick="toggleDrawer()">close</button>
+</div>
+<nav class="space-y-6">
+<a class="flex items-center gap-4 group" href="index.html">
+<span class="material-symbols-outlined text-primary" data-weight="fill">home</span>
+<span class="font-label-caps text-label-caps text-primary font-bold tracking-[0.2em] hover:translate-x-2 transition-transform duration-500">HOME</span>
+</a>
+<a class="flex items-center gap-4 group" href="about.html">
+<span class="material-symbols-outlined text-tertiary-container">info</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">ABOUT</span>
+</a>
+<a class="flex items-center gap-4 group" href="work.html">
+<span class="material-symbols-outlined text-tertiary-container">movie</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">WORK</span>
+</a>
+<a class="flex items-center gap-4 group" href="vision.html">
+<span class="material-symbols-outlined text-tertiary-container">visibility</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">VISION</span>
+</a>
+<a class="flex items-center gap-4 group" href="contact.html">
+<span class="material-symbols-outlined text-tertiary-container">mail</span>
+<span class="font-label-caps text-label-caps text-tertiary-container hover:text-on-surface hover:translate-x-2 transition-transform duration-500">CONTACT</span>
+</a>
+</nav>
+</div>
+</div>
+<div class="fixed inset-0 bg-black/60 z-[55] hidden transition-opacity duration-500" id="drawer-overlay" onclick="toggleDrawer()"></div>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<!-- Header Section -->
+<section class="mb-24 flex flex-col items-start">
+<div class="inline-block border border-secondary/20 px-4 py-1 mb-6">
+<span class="font-label-caps text-label-caps text-tertiary">PROJECT INQUIRIES</span>
+</div>
+<h2 class="font-display-lg text-headline-lg md:text-display-lg text-on-surface leading-none mb-8">
+                LET'S FRAME<br/><span class="text-primary italic">YOUR STORY</span>.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Collaborating with visionaries to capture high-end cinematic narratives. Drop us a line to start the digital lens journey.
+            </p>
+</section>
+<!-- Bento Layout for Contact Content -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Form Area (Bento Large) -->
+<div class="lg:col-span-7 glass-panel p-10 relative overflow-hidden group">
+<div class="bracket-tl opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="bracket-tr opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="bracket-bl opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="bracket-br opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<form class="space-y-12">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b border-secondary/30 focus:border-primary focus:ring-0 transition-all duration-300 py-2 text-on-surface" id="name" placeholder=" " type="text"/>
+<label class="absolute left-0 top-2 font-label-caps text-label-caps text-secondary/50 pointer-events-none transition-all duration-300" for="name">FULL NAME</label>
+</div>
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b border-secondary/30 focus:border-primary focus:ring-0 transition-all duration-300 py-2 text-on-surface" id="email" placeholder=" " type="email"/>
+<label class="absolute left-0 top-2 font-label-caps text-label-caps text-secondary/50 pointer-events-none transition-all duration-300" for="email">EMAIL ADDRESS</label>
+</div>
+</div>
+<div class="relative">
+<input class="peer w-full bg-transparent border-0 border-b border-secondary/30 focus:border-primary focus:ring-0 transition-all duration-300 py-2 text-on-surface" id="subject" placeholder=" " type="text"/>
+<label class="absolute left-0 top-2 font-label-caps text-label-caps text-secondary/50 pointer-events-none transition-all duration-300" for="subject">PROJECT TYPE</label>
+</div>
+<div class="relative">
+<textarea class="peer w-full bg-transparent border-0 border-b border-secondary/30 focus:border-primary focus:ring-0 transition-all duration-300 py-2 text-on-surface resize-none" id="message" placeholder=" " rows="4"></textarea>
+<label class="absolute left-0 top-2 font-label-caps text-label-caps text-secondary/50 pointer-events-none transition-all duration-300" for="message">THE VISION</label>
+</div>
+<button class="group relative inline-flex items-center justify-center px-12 py-4 font-label-caps text-label-caps border border-primary text-primary hover:bg-primary hover:text-surface-container-lowest transition-all duration-300 tracking-[0.2em] electric-glow" type="submit">
+                        TRANSMIT INQUIRY
+                        <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</button>
+</form>
+</div>
+<!-- Media Preview & Socials (Bento Small) -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Video Reel Preview -->
+<div class="relative aspect-video glass-panel overflow-hidden group cursor-pointer border border-secondary/20">
+<img alt="Cinematic Background" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" data-alt="A cinematic behind-the-scenes shot of a professional camera operator filming on a high-end set. The scene is illuminated with electric blue accent lights and cool silver architectural shadows. A sense of motion is captured through subtle lens flare and high-contrast minimalism, reflecting a premium production atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOzlkVwzOQgdIFxmIzqD2rnlsQpOHRsXbN9vGwmUGWsPbX3nEmxbfeh_bGH1kq-aol5rotpWX447hp_eLcHJEBa9LrO6ADjgUB6kd1hJ9BBqiLf02GYiFjgryl7-0AQNsjOY4iYCdaaqIUYi2RNABWtwyX8PEhI3TS6S6H8XDnFjTplSwvSKnplbIRE6Frap6mp4B3Hb0rE2ow_DTQdrMS-nrDOR5HSawWVsVuxLbJPxSWzmXF7JwpeKQfWqJobFsqUA50UYy-nQ"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center bg-black/40">
+<div class="w-16 h-16 border border-primary flex items-center justify-center rounded-full transition-all group-hover:scale-110 group-hover:bg-primary/20">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface mt-4 tracking-[0.3em]">VIEW 2024 SHOWREEL</span>
+</div>
+<div class="bracket-tl opacity-50"></div>
+<div class="bracket-tr opacity-50"></div>
+<div class="bracket-bl opacity-50"></div>
+<div class="bracket-br opacity-50"></div>
+</div>
+<!-- Social Links Grid -->
+<div class="glass-panel p-8 grid grid-cols-2 gap-4 flex-grow">
+<a class="flex flex-col items-center justify-center border border-secondary/10 p-6 hover:border-primary/40 hover:bg-primary/5 transition-all group" href="#">
+<span class="material-symbols-outlined text-tertiary mb-3 group-hover:text-primary transition-colors">camera</span>
+<span class="font-label-caps text-[10px] text-secondary">INSTAGRAM</span>
+</a>
+<a class="flex flex-col items-center justify-center border border-secondary/10 p-6 hover:border-primary/40 hover:bg-primary/5 transition-all group" href="#">
+<span class="material-symbols-outlined text-tertiary mb-3 group-hover:text-primary transition-colors">movie</span>
+<span class="font-label-caps text-[10px] text-secondary">VIMEO</span>
+</a>
+<a class="flex flex-col items-center justify-center border border-secondary/10 p-6 hover:border-primary/40 hover:bg-primary/5 transition-all group" href="#">
+<span class="material-symbols-outlined text-tertiary mb-3 group-hover:text-primary transition-colors">link</span>
+<span class="font-label-caps text-[10px] text-secondary">LINKEDIN</span>
+</a>
+<a class="flex flex-col items-center justify-center border border-secondary/10 p-6 hover:border-primary/40 hover:bg-primary/5 transition-all group" href="#">
+<span class="material-symbols-outlined text-tertiary mb-3 group-hover:text-primary transition-colors">mail</span>
+<span class="font-label-caps text-[10px] text-secondary">DIRECT</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Location/Contact Info Bar -->
+<div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-gutter py-12 border-t border-secondary/10">
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">OFFICE</span>
+<p class="font-body-md text-on-surface-variant">LENS DISTRICT<br/>LOS ANGELES, CA</p>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">PHONE</span>
+<p class="font-body-md text-on-surface-variant">+1 (310) 555-0192</p>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">AVAILABILITY</span>
+<p class="font-body-md text-on-surface-variant">WORLDWIDE BOOKINGS<br/>OPEN FOR Q3/Q4 2024</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface border-t border-secondary/10 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop gap-gutter w-full max-w-max-width mx-auto">
+<div class="font-headline-md text-headline-md text-on-surface tracking-tighter">EDDI RAE</div>
+<div class="font-label-caps text-label-caps text-tertiary dark:text-tertiary">
+                © 2024 EDDI RAE PRODUCTIONS. ALL RIGHTS RESERVED.
+            </div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">VIMEO</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors cursor-pointer" href="#">LINKEDIN</a>
+</div>
+</div>
+</footer>
+<!-- Animated Particles Overlay for atmospheric effect -->
+<canvas class="fixed inset-0 pointer-events-none -z-10 opacity-30" id="atmosphere"></canvas>
+<script>
+        // Micro-interaction for the atmosphere
+        const canvas = document.getElementById('atmosphere');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        function initCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        class Particle {
+            constructor() {
+                this.reset();
+            }
+            reset() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2;
+                this.speedX = (Math.random() - 0.5) * 0.5;
+                this.speedY = (Math.random() - 0.5) * 0.5;
+                this.alpha = Math.random() * 0.5;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) {
+                    this.reset();
+                }
+            }
+            draw() {
+                ctx.fillStyle = `rgba(173, 199, 255, ${this.alpha})`;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function setup() {
+            initCanvas();
+            for (let i = 0; i < 50; i++) {
+                particles.push(new Particle());
+            }
+            animate();
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.addEventListener('resize', initCanvas);
+        setup();
+
+        // Form interaction logging
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Transmission Received. The Digital Lens is focusing...');
+        });
+    </script>
+</body></html>
